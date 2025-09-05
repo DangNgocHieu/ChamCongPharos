@@ -1,0 +1,9 @@
+services:
+    - type: web
+      name: chamcong-backend
+      env: python
+      region: oregon
+      plan: free
+      branch: master
+      buildCommand: pip install -r requirements.txt
+      startCommand: python index.py
